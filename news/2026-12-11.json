@@ -128,6 +128,80 @@
   "tags": []
  },
  {
+  "ticker": "AAPL",
+  "id": "rss:3843b1a1-b334-3fd4-9c3c-427be36728d8",
+  "title": "Tech Is “Roughly 40% of Market Value, but Only 4.6% of GDP,” per Morgan Stanley’s Sarah Wolfe",
+  "time": "2026-12-11T07:05:46Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:6b589f35-7dbc-3e42-8d73-7f951bca89c0",
+  "title": "Does Board Refresh Change The Bull Case For Insulet (PODD)?",
+  "time": "2026-12-11T07:17:04Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:08f52d0a-0cd7-3a35-aa1f-5de6bb8bba59",
+  "title": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
+  "time": "2026-12-11T09:32:09Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:b7ecf5ff-a6a3-3080-a822-ac52a04959f9",
+  "title": "Apple’s New Phone Could Be “One of the Better New Products in the History of Apple,” per Bloomberg Intelligence",
+  "time": "2026-12-11T11:38:20Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:1508c91b-5190-371e-9201-3f5458d5fd82",
+  "title": "Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’",
+  "time": "2026-12-11T12:15:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:135faebf-8abc-33ac-9224-437adfdbd14b",
+  "title": "This Week In Cloud AI - Surge In AI Demand Benefits io.net's Flexible GPU Solutions",
+  "time": "2026-12-11T12:37:38Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:c29974c4-7c6c-33b4-ad11-766b03686e54",
+  "title": "Apple Inc. (AAPL) Is a Trending Stock: Facts to Know Before Betting on It",
+  "time": "2026-12-11T13:00:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:b74da327-8203-3625-a70f-a21baa7582a1",
+  "title": "VUG Is Down 16%. How Bad Were Past Falls?",
+  "time": "2026-12-11T13:34:13Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:e219ff8d-98e8-373e-9c31-5c13f89ef929",
+  "title": "Should You Sell SPHQ After Its 10% Drop?",
+  "time": "2026-12-11T14:03:15Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:cde84560-94f4-30f5-9044-9081e0122457",
+  "title": "SCHD vs. DGRO: Which of America’s Favorite Dividend ETFs Is the Better Buy for 2027?",
+  "time": "2026-12-11T14:03:32Z",
+  "tags": [
+   "capital"
+  ]
+ },
+ {
   "ticker": "AMD",
   "id": "rss:522729bd-0825-3a35-a5cc-946d0ffdc4b0",
   "title": "Nvidia’s “75 Percent, 70 Percent Gross Margins” Invite Competition, per Dan Greenhouse. Good News for AMD",
@@ -277,9 +351,104 @@
  },
  {
   "ticker": "AMD",
+  "id": "rss:e9f51a1c-a273-39b5-84e7-4cd700a614de",
+  "title": "Tech stocks regain footing amid oil price drop",
+  "time": "2026-12-11T01:36:50Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
   "id": "rss:46fd8a51-53fa-3a8b-82e0-11836a54c097",
   "title": "Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships",
   "time": "2026-12-11T03:22:54Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:8a9bbcdf-84a7-3f5c-a131-97b1499a8bf4",
+  "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
+  "time": "2026-12-11T09:59:38Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:3418c7df-28cb-4562-9233-592ba2d33522",
+  "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
+  "time": "2026-12-11T10:21:34Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:9edb0743-23ee-32ff-8aad-86959a896b71",
+  "title": "Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline",
+  "time": "2026-12-11T11:31:20Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:ac9737e5-d936-3873-80df-6c338f8c8e32",
+  "title": "$1,000 in Intel 10 Years Ago Is Worth $1,579 Today. $1,000 in the S&P 500? $3,324",
+  "time": "2026-12-11T12:21:08Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:92cd8419-b23f-38da-b0d1-5a14e8e09860",
+  "title": "Premarket movers: Planet Labs, RH slide on weak outlooks; Nvidia rebounds",
+  "time": "2026-12-11T12:27:38Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:98a909d4-37ae-3015-ae5f-aa90f62ed47c",
+  "title": "7 Stocks' Profit Growth Expected To Soar 100% — Or More — In 2027",
+  "time": "2026-12-11T13:00:21Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:813ae393-f6e8-3b13-bbc5-65479778fe21",
+  "title": "Prediction: This Will Be AMD's Stock Price by the End of 2027",
+  "time": "2026-12-11T13:25:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:9d38dfdf-6bfb-34e7-9913-355e0655a6bb",
+  "title": "SOXX ETF Fell Hard. What Happened After Past Drops?",
+  "time": "2026-12-11T13:32:05Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:25cad1a6-5566-35f3-b5b1-589a6b7391d4",
+  "title": "Own AMD Or Nvidia? Both Valuations Roughly Halved",
+  "time": "2026-12-11T13:43:06Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:c4e86a26-27c4-3b71-9733-76e9ef965b0b",
+  "title": "Nasdaq Futures Edge Higher as Technology Stocks Stabilise and Brent Crude Falls Below $85",
+  "time": "2026-12-11T13:45:49Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:c8b03ec6-4d7a-41a1-9a0d-9fefd89f28b4",
+  "title": "Nvidia stock stabilizes as chip sector attempts rebound",
+  "time": "2026-12-11T14:15:57Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:e2f9fb6e-4839-3f0e-a38a-d38cc4054328",
+  "title": "Jensen Huang Told Congress His Affair With a Suspected Chinese Spy Was ‘a Serious Personal Mistake.’ Nvidia Has Tumbled 16% This Week as Lawmakers Question His Future",
+  "time": "2026-12-11T14:21:04Z",
   "tags": []
  },
  {
@@ -427,6 +596,158 @@
   "id": "rss:d884e109-ecde-38d1-bd00-8cea3f62e676",
   "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
   "time": "2026-12-11T02:45:57Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:843ca936-cb00-3d0e-b230-28eb3e1fda8e",
+  "title": "Why Love The Yo-Yo Economy?",
+  "time": "2026-12-11T11:00:40Z",
+  "tags": [
+   "deal"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:c87803e6-6525-3136-9adf-4ccc3962692b",
+  "title": "Amazon Is “Landing 2 Million Nvidia Chips” Over Two Years, Says AWS’s CEO. Trainium Isn’t Replacing Nvidia Yet",
+  "time": "2026-12-11T11:14:41Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:f1cfa2f0-f1e0-379a-bb9c-8e895fd9fa88",
+  "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+  "time": "2026-12-11T11:51:00Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:c8089612-5a51-433b-908f-0d8328124783",
+  "title": "Why Meta will win the AI agent race",
+  "time": "2026-12-11T12:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:1508c91b-5190-371e-9201-3f5458d5fd82",
+  "title": "Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’",
+  "time": "2026-12-11T12:15:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:5c25cc88-1736-30be-84c0-0b254abc758b",
+  "title": "Anthropic's CEO Is TIME's Person Of The Year. Amazon Fell 83% After Bezos Got The Cover.",
+  "time": "2026-12-11T12:36:40Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:29b1b505-ac05-3786-9df0-05cf4cc3be2d",
+  "title": "An Unlikely Hero Halts the Brutal Stock Market Selloff",
+  "time": "2026-12-11T12:39:00Z",
+  "tags": [
+   "halt"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:303e0cb9-9303-3e8c-8c20-f9a53f5ec3d0",
+  "title": "These are JPMorgan’s top internet picks for 2027",
+  "time": "2026-12-11T12:51:42Z",
+  "tags": [
+   "analyst"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:b335a8dc-3c72-3e08-9c09-b1278e6c1a72",
+  "title": "Record Holiday Online Spending: E-Commerce ETFs Taking Lead in Retail",
+  "time": "2026-12-11T13:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:b74da327-8203-3625-a70f-a21baa7582a1",
+  "title": "VUG Is Down 16%. How Bad Were Past Falls?",
+  "time": "2026-12-11T13:34:13Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:40665901-87d9-3214-89cf-8ddcc6d9d0c9",
+  "title": "Is Amazon Stock Down On AI Or New York?",
+  "time": "2026-12-11T13:34:13Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:51ba1657-a98d-3f41-a954-5e74556a6262",
+  "title": "Bloomberg Intelligence “Cut Our Hyperscale Cloud Expectations by About $300 Billion.” Bad News for Microsoft and Amazon",
+  "time": "2026-12-11T13:35:39Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:0d5b6bfd-616e-3a12-8e83-fcb2ca0dd7af",
+  "title": "Amazon Could Be a Big Winner as AI Cloud Rivals Face $515B Spending Cut, Says Investor Joseph Carlson",
+  "time": "2026-12-11T13:44:26Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:5d701d3a-3944-30de-ac81-7462dde5b3ef",
+  "title": "Dan Ives Says Bears ‘Will Rule’ In Nvidia-Led ‘Category 5 Hurricane’ Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
+  "time": "2026-12-11T13:54:15Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:99083195-fd8f-392b-99a9-303154fe0529",
+  "title": "OLEHENRIKSEN Makes Its Amazon Debut",
+  "time": "2026-12-11T14:00:00Z",
+  "tags": [
+   "regulatory"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:744c4b8d-2513-3aba-ab43-36f8b7e902fd",
+  "title": "“Better Is Truly Better Than Bigger”: UPS Is Up 13% in a Year. Take Profits, or Buy More?",
+  "time": "2026-12-11T14:00:32Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:53faba60-104e-34ee-a488-cff626067a0e",
+  "title": "Relativity Space reveals $565 million launch pad, Amazon deal",
+  "time": "2026-12-11T14:01:20Z",
+  "tags": [
+   "deal"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:ccdae6d0-1aca-3061-b161-da641df62e8f",
+  "title": "‘We Knew There Were Problems,’ Says Larry Ellison of the $27 Billion VA Health Records Deal. Oracle Is Down 50% in 2026 Ahead of Earnings",
+  "time": "2026-12-11T14:13:07Z",
+  "tags": [
+   "earnings",
+   "deal"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:15c2c96d-ea40-3791-972f-79ce4f26b1bf",
+  "title": "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027.",
+  "time": "2026-12-11T14:17:02Z",
   "tags": []
  },
  {
@@ -589,6 +910,139 @@
   "tags": []
  },
  {
+  "ticker": "GOOGL",
+  "id": "rss:6bcdccef-fca1-3ed5-a24f-43a7ace5f6cd",
+  "title": "Bloom Energy Stock Is Up Over 83%. Here’s the Next Price Target",
+  "time": "2026-12-11T12:47:33Z",
+  "tags": [
+   "earnings",
+   "analyst"
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:303e0cb9-9303-3e8c-8c20-f9a53f5ec3d0",
+  "title": "These are JPMorgan’s top internet picks for 2027",
+  "time": "2026-12-11T12:51:42Z",
+  "tags": [
+   "analyst"
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:bad61970-cfa8-335b-98a4-7e16978e84cc",
+  "title": "Here’s One Place Where Data Centers Are Lowering Residents’ Electric Bills",
+  "time": "2026-12-11T13:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:ca2f52f0-e89a-38c8-8d3c-26ed5ca7f95e",
+  "title": "Foreigners blocked from accessing powerful Chinese AI tool",
+  "time": "2026-12-11T13:01:25Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:a687b3ef-4670-33c0-a09c-d035dbbdc74f",
+  "title": "What's Happening With Alphabet Stock's One-Third Drop?",
+  "time": "2026-12-11T13:02:24Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:363f8b9e-ba54-39c4-9e4e-f7fb099f1e7e",
+  "title": "Broadcom’s AI Revenue Is “on Track to Double in 2027 and 2028,” per Analysts. Nvidia Has a Rival",
+  "time": "2026-12-11T13:06:06Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:b74da327-8203-3625-a70f-a21baa7582a1",
+  "title": "VUG Is Down 16%. How Bad Were Past Falls?",
+  "time": "2026-12-11T13:34:13Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:513295e3-25a7-4b36-8e0a-1a1c68e331e0",
+  "title": "Broadcom's mystery AI chip customer could be SpaceX, analysts say",
+  "time": "2026-12-11T13:47:36Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:c0b53f32-0219-317d-8b85-d2f59b139ce6",
+  "title": "Anthropic Takes 55% of Enterprise AI Model API Spending, per Menlo Ventures. Alphabet Has Ground to Make Up",
+  "time": "2026-12-11T13:50:52Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:5d701d3a-3944-30de-ac81-7462dde5b3ef",
+  "title": "Dan Ives Says Bears ‘Will Rule’ In Nvidia-Led ‘Category 5 Hurricane’ Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
+  "time": "2026-12-11T13:54:15Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:67dffb5c-d78f-3b45-85ae-3a74b9fbeb04",
+  "title": "Karman Industries Raises $320 Million to Build Modern Thermal and Power Infrastructure with over 3GW of Data Center Demand",
+  "time": "2026-12-11T14:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:e458a17d-1c49-375d-b2e0-d2646d5c6711",
+  "title": "Data center cooling startup Karman hits $1.6B valuation in $320M round - Bloomberg",
+  "time": "2026-12-11T14:03:58Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:ccdae6d0-1aca-3061-b161-da641df62e8f",
+  "title": "‘We Knew There Were Problems,’ Says Larry Ellison of the $27 Billion VA Health Records Deal. Oracle Is Down 50% in 2026 Ahead of Earnings",
+  "time": "2026-12-11T14:13:07Z",
+  "tags": [
+   "earnings",
+   "deal"
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:15c2c96d-ea40-3791-972f-79ce4f26b1bf",
+  "title": "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027.",
+  "time": "2026-12-11T14:17:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:c31de05b-4b35-32a0-a0c7-cd3724b12528",
+  "title": "TeraWulf Is Down 19% in a Month. Its CEO Pushes Back: “Don’t Put Me in the NeoCloud ETF”",
+  "time": "2026-12-11T14:18:01Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:69c3ef14-7688-3d5e-b4d8-6b4e0baaecdd",
+  "title": "Walt Disney (DIS) Names Jennifer Prince Its First Head Of Commercial Partnerships",
+  "time": "2026-12-11T14:18:46Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:aee35f91-51bb-3cd6-8d13-1dc1ac24185d",
+  "title": "5 Blue-Chip Stocks Smart Money Is Buying While Retail Investors Fall for This Market Trick",
+  "time": "2026-12-11T14:35:48Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
   "ticker": "META",
   "id": "rss:4afb653b-9357-382c-b272-ff36c84f3748",
   "title": "Meta's Muse AI app gains momentum after EU expansion, Jefferies says",
@@ -735,6 +1189,142 @@
   "tags": [
    "people"
   ]
+ },
+ {
+  "ticker": "META",
+  "id": "rss:7fe799dd-fb98-3d3a-b756-51c9d4117c3f",
+  "title": "Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches",
+  "time": "2026-12-11T11:04:02Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "META",
+  "id": "rss:35336f50-74b0-3483-b7f3-4afb5d17df57",
+  "title": "Anthropic: The AI Safety Warning Is Getting Harder to Ignore",
+  "time": "2026-12-11T11:10:40Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "META",
+  "id": "rss:f1cfa2f0-f1e0-379a-bb9c-8e895fd9fa88",
+  "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+  "time": "2026-12-11T11:51:00Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "META",
+  "id": "rss:c8089612-5a51-433b-908f-0d8328124783",
+  "title": "Why Meta will win the AI agent race",
+  "time": "2026-12-11T12:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:1508c91b-5190-371e-9201-3f5458d5fd82",
+  "title": "Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’",
+  "time": "2026-12-11T12:15:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:e8959dd4-e647-3efe-a523-b6db4bdc7460",
+  "title": "Meta Is Closing WhatsApp to Outside AI Assistants. Who Loses and What Meta Gains.",
+  "time": "2026-12-11T12:18:15Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:54252603-91f2-3125-a8a9-bded123e2e54",
+  "title": "Anthropic Raises New Concerns Over AI Safety",
+  "time": "2026-12-11T12:21:18Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:303e0cb9-9303-3e8c-8c20-f9a53f5ec3d0",
+  "title": "These are JPMorgan’s top internet picks for 2027",
+  "time": "2026-12-11T12:51:42Z",
+  "tags": [
+   "analyst"
+  ]
+ },
+ {
+  "ticker": "META",
+  "id": "rss:d0d5c192-a599-39c8-8d4a-563165fa79a7",
+  "title": "Investors Heavily Search Meta Platforms, Inc. (META): Here is What You Need to Know",
+  "time": "2026-12-11T13:00:05Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:87915f0e-0f3a-3dda-a9fa-4d882dd7b085",
+  "title": "Can Meta Bring Back The Buzz In Muse AI? Zuckerberg Eyes Expansion",
+  "time": "2026-12-11T13:00:30Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:db5fb6a8-316f-35df-95b0-8dc8ac8198d0",
+  "title": "Jim Cramer: Hyperscalers Use Broadcom and Marvell So They “Don’t Have to Buy Expensive Chips” From Nvidia",
+  "time": "2026-12-11T13:20:38Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:b74da327-8203-3625-a70f-a21baa7582a1",
+  "title": "VUG Is Down 16%. How Bad Were Past Falls?",
+  "time": "2026-12-11T13:34:13Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:eda70b3b-70f8-3665-8916-3e9bdcd6bcc6",
+  "title": "Oracle’s “Valuation Is Too Cheap to Ignore,” Says Truist. Its Credit Swaps Disagree",
+  "time": "2026-12-11T13:36:28Z",
+  "tags": [
+   "analyst"
+  ]
+ },
+ {
+  "ticker": "META",
+  "id": "rss:cec0c418-1ff6-30af-a693-c17fe28182c1",
+  "title": "After a 70% Crash, Leopold Aschenbrenner’s 5.6% Stake Makes Nebius a Buy Under $95",
+  "time": "2026-12-11T13:45:41Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:513295e3-25a7-4b36-8e0a-1a1c68e331e0",
+  "title": "Broadcom's mystery AI chip customer could be SpaceX, analysts say",
+  "time": "2026-12-11T13:47:36Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:c0b53f32-0219-317d-8b85-d2f59b139ce6",
+  "title": "Anthropic Takes 55% of Enterprise AI Model API Spending, per Menlo Ventures. Alphabet Has Ground to Make Up",
+  "time": "2026-12-11T13:50:52Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:5d701d3a-3944-30de-ac81-7462dde5b3ef",
+  "title": "Dan Ives Says Bears ‘Will Rule’ In Nvidia-Led ‘Category 5 Hurricane’ Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
+  "time": "2026-12-11T13:54:15Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:15c2c96d-ea40-3791-972f-79ce4f26b1bf",
+  "title": "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027.",
+  "time": "2026-12-11T14:17:02Z",
+  "tags": []
  },
  {
   "ticker": "MSFT",
@@ -891,6 +1481,144 @@
   "tags": []
  },
  {
+  "ticker": "MSFT",
+  "id": "rss:2374604a-bada-313d-9cf7-0f65d00e039f",
+  "title": "AI Could See “a Lot of Failure in the Sector, Probably Up to CoreWeave,” Without Systemic Damage, per CNBC’s Peterson",
+  "time": "2026-12-11T11:05:35Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:1508c91b-5190-371e-9201-3f5458d5fd82",
+  "title": "Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’",
+  "time": "2026-12-11T12:15:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:f6cdd4b5-c906-304c-802d-d68f7aa636c3",
+  "title": "‘There will be something happening every week’: Bill Gates warns of relentless wave of cyberattacks in 2027",
+  "time": "2026-12-11T12:17:13Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:3c9f3958-768f-397d-892d-af4498b2568d",
+  "title": "Blame “the Computer Software Line Item” for the Fed’s Hike, per Bloomberg Economics. AI Is Now Inflationary",
+  "time": "2026-12-11T12:21:47Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:135faebf-8abc-33ac-9224-437adfdbd14b",
+  "title": "This Week In Cloud AI - Surge In AI Demand Benefits io.net's Flexible GPU Solutions",
+  "time": "2026-12-11T12:37:38Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:9b4bf845-b27e-301a-8428-318c81bd9ce9",
+  "title": "Dan Niles: OpenAI “Missing Their Revenue Targets by 20%” Is the Real AI Story. Bad News for Microsoft",
+  "time": "2026-12-11T13:32:59Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:b74da327-8203-3625-a70f-a21baa7582a1",
+  "title": "VUG Is Down 16%. How Bad Were Past Falls?",
+  "time": "2026-12-11T13:34:13Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:51ba1657-a98d-3f41-a954-5e74556a6262",
+  "title": "Bloomberg Intelligence “Cut Our Hyperscale Cloud Expectations by About $300 Billion.” Bad News for Microsoft and Amazon",
+  "time": "2026-12-11T13:35:39Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:cec0c418-1ff6-30af-a693-c17fe28182c1",
+  "title": "After a 70% Crash, Leopold Aschenbrenner’s 5.6% Stake Makes Nebius a Buy Under $95",
+  "time": "2026-12-11T13:45:41Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:c0b53f32-0219-317d-8b85-d2f59b139ce6",
+  "title": "Anthropic Takes 55% of Enterprise AI Model API Spending, per Menlo Ventures. Alphabet Has Ground to Make Up",
+  "time": "2026-12-11T13:50:52Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:5d701d3a-3944-30de-ac81-7462dde5b3ef",
+  "title": "Dan Ives Says Bears ‘Will Rule’ In Nvidia-Led ‘Category 5 Hurricane’ Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
+  "time": "2026-12-11T13:54:15Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:67dffb5c-d78f-3b45-85ae-3a74b9fbeb04",
+  "title": "Karman Industries Raises $320 Million to Build Modern Thermal and Power Infrastructure with over 3GW of Data Center Demand",
+  "time": "2026-12-11T14:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:e219ff8d-98e8-373e-9c31-5c13f89ef929",
+  "title": "Should You Sell SPHQ After Its 10% Drop?",
+  "time": "2026-12-11T14:03:15Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:cde84560-94f4-30f5-9044-9081e0122457",
+  "title": "SCHD vs. DGRO: Which of America’s Favorite Dividend ETFs Is the Better Buy for 2027?",
+  "time": "2026-12-11T14:03:32Z",
+  "tags": [
+   "capital"
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:e458a17d-1c49-375d-b2e0-d2646d5c6711",
+  "title": "Data center cooling startup Karman hits $1.6B valuation in $320M round - Bloomberg",
+  "time": "2026-12-11T14:03:58Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:ccdae6d0-1aca-3061-b161-da641df62e8f",
+  "title": "‘We Knew There Were Problems,’ Says Larry Ellison of the $27 Billion VA Health Records Deal. Oracle Is Down 50% in 2026 Ahead of Earnings",
+  "time": "2026-12-11T14:13:07Z",
+  "tags": [
+   "earnings",
+   "deal"
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:15c2c96d-ea40-3791-972f-79ce4f26b1bf",
+  "title": "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027.",
+  "time": "2026-12-11T14:17:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:190db53e-48cb-3173-a112-95134cdf546d",
+  "title": "AI-Powered Speech Synthesis Market Forecast to Grow from $4.84 Billion (2026) to $15.37 Billion by 2032, Profiling Amazon Web Services, Microsoft, IBM, Baidu, ElevenLabs & 20 Other Key Players",
+  "time": "2026-12-11T14:23:00Z",
+  "tags": [
+   "earnings",
+   "capital"
+  ]
+ },
+ {
   "ticker": "NVDA",
   "id": "rss:1c05d18b-cdb9-35b3-a80a-1869457b7306",
   "title": "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
@@ -1025,6 +1753,157 @@
   ]
  },
  {
+  "ticker": "NVDA",
+  "id": "rss:499058b0-b42a-39b2-9a83-f1aa2e7b1e25",
+  "title": "Dell Shares Fall 5% as Nvidia Plans Changes to AI Infrastructure Supply Model",
+  "time": "2026-12-11T13:44:15Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:cec0c418-1ff6-30af-a693-c17fe28182c1",
+  "title": "After a 70% Crash, Leopold Aschenbrenner’s 5.6% Stake Makes Nebius a Buy Under $95",
+  "time": "2026-12-11T13:45:41Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:c4e86a26-27c4-3b71-9733-76e9ef965b0b",
+  "title": "Nasdaq Futures Edge Higher as Technology Stocks Stabilise and Brent Crude Falls Below $85",
+  "time": "2026-12-11T13:45:49Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:513295e3-25a7-4b36-8e0a-1a1c68e331e0",
+  "title": "Broadcom's mystery AI chip customer could be SpaceX, analysts say",
+  "time": "2026-12-11T13:47:36Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:02987a4c-096a-37eb-a3a9-2a818c6ac9fb",
+  "title": "Update: US Equity Futures Slightly Higher Pre-Bell in Rebound After AI-Related Selloffs",
+  "time": "2026-12-11T13:47:54Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:b406ad9e-6237-32bf-8f2a-026d53be633c",
+  "title": "CoreWeave Sinks 20% in a Week on OpenAI Worries as Michael Burry Warns of a “Rapidly Tightening Lending Environment”",
+  "time": "2026-12-11T13:50:40Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:f6f26b66-8802-3a61-8ad7-ec625e0e964b",
+  "title": "Nvidia Stock Is Now Back Where It Was Before Huang Returned",
+  "time": "2026-12-11T13:52:36Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:5d701d3a-3944-30de-ac81-7462dde5b3ef",
+  "title": "Dan Ives Says Bears ‘Will Rule’ In Nvidia-Led ‘Category 5 Hurricane’ Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
+  "time": "2026-12-11T13:54:15Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:e0da0716-46f3-312a-98cc-112421eabbfa",
+  "title": "Anthropic Stock At $116 As Its $44.6 Billion Builder Pauses. Buy Or Sell?",
+  "time": "2026-12-11T13:56:55Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:7e38c7ef-2e24-3ee2-a719-fb4bbc47f7b7",
+  "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
+  "time": "2026-12-11T14:02:30Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:c24a3a3c-c22b-322a-9f1c-2a7fa98998f8",
+  "title": "The S&P 500 Fell 2.9% The Day After A Fed Hike. Here's What Followed The Last 22 Drops Like It",
+  "time": "2026-12-11T14:03:15Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:2afc5678-d6a8-320b-8d3b-4a58a1620f56",
+  "title": "The 1 Investing Habit That Matters Far More Than Timing the Market",
+  "time": "2026-12-11T14:05:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:87593a71-07f9-3643-9f58-cd2d4952a584",
+  "title": "Here Are the Top 5 Investment Moves That Americans Plan to Make in 2027",
+  "time": "2026-12-11T14:05:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:6f77171d-cbce-381d-b9a0-1cf797315f47",
+  "title": "Analyst predicts AI stock sell-off won’t end until mid-2027. Here’s why",
+  "time": "2026-12-11T14:10:26Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:c8b03ec6-4d7a-41a1-9a0d-9fefd89f28b4",
+  "title": "Nvidia stock stabilizes as chip sector attempts rebound",
+  "time": "2026-12-11T14:15:57Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:07f5c523-a54e-489b-8e88-83ab35ec5e55",
+  "title": "Lawmakers slam Jensen Huang after closed hearing",
+  "time": "2026-12-11T14:20:39Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:e2f9fb6e-4839-3f0e-a38a-d38cc4054328",
+  "title": "Jensen Huang Told Congress His Affair With a Suspected Chinese Spy Was ‘a Serious Personal Mistake.’ Nvidia Has Tumbled 16% This Week as Lawmakers Question His Future",
+  "time": "2026-12-11T14:21:04Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:75b197e1-6dcd-3665-9dfe-869a0b20d704",
+  "title": "Oracle Stock Is Down 61% Before Earnings. Buy the Dip?",
+  "time": "2026-12-11T14:22:42Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:aee35f91-51bb-3cd6-8d13-1dc1ac24185d",
+  "title": "5 Blue-Chip Stocks Smart Money Is Buying While Retail Investors Fall for This Market Trick",
+  "time": "2026-12-11T14:35:48Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
   "ticker": "QNT",
   "id": "rss:ce903bb1-9abb-3028-9132-65728fa44118",
   "title": "Quantinuum’s $14.6 Billion Price Tag On $29 Million Sales",
@@ -1036,6 +1915,13 @@
   "id": "rss:41b20b8c-1795-3198-85ea-dfbe2459f97f",
   "title": "2027 Tech Catalysts: 4 AI and Quantum Stocks to Buy for Solid Gains",
   "time": "2026-12-10T19:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "QNT",
+  "id": "rss:92502791-3ca0-3ecf-b603-757b3d3590ce",
+  "title": "The Zacks Analyst Blog Highlights FormFactor, Qnity, D-Wave and Quantinuum",
+  "time": "2026-12-11T06:24:00Z",
   "tags": []
  },
  {
@@ -1127,6 +2013,45 @@
    "earnings",
    "macro"
   ]
+ },
+ {
+  "ticker": "QQQ",
+  "id": "rss:454fd7f1-7533-3f66-88c1-aac1b1738c3c",
+  "title": "Tesla Stock Is Down 18% in a Week, and Cybercab Couldn’t Stop the Slide",
+  "time": "2026-12-11T12:12:24Z",
+  "tags": []
+ },
+ {
+  "ticker": "QQQ",
+  "id": "rss:a26165e1-cc34-38e9-b6f2-cf2bfe478853",
+  "title": "Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage)",
+  "time": "2026-12-11T13:57:55Z",
+  "tags": []
+ },
+ {
+  "ticker": "QQQ",
+  "id": "rss:c24a3a3c-c22b-322a-9f1c-2a7fa98998f8",
+  "title": "The S&P 500 Fell 2.9% The Day After A Fed Hike. Here's What Followed The Last 22 Drops Like It",
+  "time": "2026-12-11T14:03:15Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "QQQ",
+  "id": "rss:a9b337c5-e6c4-35ea-8c8b-f82ef0d94874",
+  "title": "Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall",
+  "time": "2026-12-11T14:06:13Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "QQQ",
+  "id": "rss:59a23c86-d949-3bd8-9f91-4bd5b778dae6",
+  "title": "Anthropic Stock At $116: Is The Index Buying Priced In?",
+  "time": "2026-12-11T14:15:56Z",
+  "tags": []
  },
  {
   "ticker": "SPY",
@@ -1277,6 +2202,58 @@
   "id": "rss:cd133219-00a9-3677-8584-654fba41b2e7",
   "title": "Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
   "time": "2026-12-11T04:30:05Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:843ca936-cb00-3d0e-b230-28eb3e1fda8e",
+  "title": "Why Love The Yo-Yo Economy?",
+  "time": "2026-12-11T11:00:40Z",
+  "tags": [
+   "deal"
+  ]
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:c5f9e5cf-908b-3db7-933f-000c05a7d034",
+  "title": "Costco's Profit Jumped 26%. Half Came From One-Offs",
+  "time": "2026-12-11T11:02:44Z",
+  "tags": []
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:83171227-e5e3-3caa-ba72-c4f6df368774",
+  "title": "Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead",
+  "time": "2026-12-11T13:17:54Z",
+  "tags": [
+   "capital"
+  ]
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:c24a3a3c-c22b-322a-9f1c-2a7fa98998f8",
+  "title": "The S&P 500 Fell 2.9% The Day After A Fed Hike. Here's What Followed The Last 22 Drops Like It",
+  "time": "2026-12-11T14:03:15Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:3390fc9a-1731-3899-bde5-dfa874f0a576",
+  "title": "Why The Fed Said No To Trump: In The Nixon Era, $1M In Stocks Fell To $532,000 After Inflation",
+  "time": "2026-12-11T14:05:24Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:a9b337c5-e6c4-35ea-8c8b-f82ef0d94874",
+  "title": "Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall",
+  "time": "2026-12-11T14:06:13Z",
   "tags": [
    "macro"
   ]
@@ -1439,5 +2416,143 @@
    "earnings",
    "deal"
   ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:5a325356-8066-3240-b33e-520976b28189",
+  "title": "Forget SpaceX: Tesla Energy Wins From Colossus 3’s Potential $4 Billion Megapack Order",
+  "time": "2026-12-11T10:35:34Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:f3ebce87-7a7d-396e-bb78-0a26aad63d93",
+  "title": "This Week In Electric Vehicles - Hubber Powers Up Urban Infrastructure With $20M Investment",
+  "time": "2026-12-11T10:39:26Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:e29d9a4c-4c97-3df1-a58d-c96c200ba0cc",
+  "title": "Wall Street was shocked by implosion of SpaceX-Tesla merger — but securities lawyers weren’t",
+  "time": "2026-12-11T11:00:00Z",
+  "tags": [
+   "deal"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:78597787-e759-3fc8-aedd-329944a45579",
+  "title": "Tesla’s Driver-Assistance Technology Receives 52% Support in European Survey Ahead of Potential EU Approval Vote",
+  "time": "2026-12-11T11:00:50Z",
+  "tags": [
+   "regulatory"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:b6b5468a-3fce-3e0d-8d69-0fac30d47e29",
+  "title": "SpaceX Stock Is a Haven In This Brutal AI Selloff",
+  "time": "2026-12-11T11:07:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:4cd07729-de04-3b63-bc3b-07cf9372af20",
+  "title": "UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition — Downgrades Lyft",
+  "time": "2026-12-11T11:47:11Z",
+  "tags": [
+   "analyst"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:454fd7f1-7533-3f66-88c1-aac1b1738c3c",
+  "title": "Tesla Stock Is Down 18% in a Week, and Cybercab Couldn’t Stop the Slide",
+  "time": "2026-12-11T12:12:24Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:1508c91b-5190-371e-9201-3f5458d5fd82",
+  "title": "Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’",
+  "time": "2026-12-11T12:15:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:dd10c988-e857-39c3-a4ff-48620ee902b3",
+  "title": "Musk Calls Off SpaceX-Tesla Merger and SpaceX Unlocks $102B While Tesla Faces China Pressure",
+  "time": "2026-12-11T12:15:35Z",
+  "tags": [
+   "deal"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:ac9737e5-d936-3873-80df-6c338f8c8e32",
+  "title": "$1,000 in Intel 10 Years Ago Is Worth $1,579 Today. $1,000 in the S&P 500? $3,324",
+  "time": "2026-12-11T12:21:08Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:5c25cc88-1736-30be-84c0-0b254abc758b",
+  "title": "Anthropic's CEO Is TIME's Person Of The Year. Amazon Fell 83% After Bezos Got The Cover.",
+  "time": "2026-12-11T12:36:40Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:51390671-8c5d-384f-98ea-fde8fe2f7077",
+  "title": "Investors Heavily Search Tesla, Inc. (TSLA): Here is What You Need to Know",
+  "time": "2026-12-11T13:00:04Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:2e852494-2bf5-3a97-b148-5cd8818d400b",
+  "title": "Tesla Stock Is Having a Terrible Week But Worth Buying at This Level",
+  "time": "2026-12-11T13:23:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:efd4757e-13e3-301a-8077-a20d689865ea",
+  "title": "Wells Fargo cuts Uber, Lyft on Tesla, Waymo robotaxi threat to U.S. rideshare",
+  "time": "2026-12-11T13:31:18Z",
+  "tags": [
+   "analyst"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:b74da327-8203-3625-a70f-a21baa7582a1",
+  "title": "VUG Is Down 16%. How Bad Were Past Falls?",
+  "time": "2026-12-11T13:34:13Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:8535e65a-70c7-3436-8048-bb937851b255",
+  "title": "SpaceX and Tesla Didn't Merge. History Says It's Probably for the Best.",
+  "time": "2026-12-11T13:50:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:babc2e7e-46e8-3e26-b241-eb8385c0236c",
+  "title": "Uber Is Bringing in $9.8 Billion of Free Cash Flow a Year, per Jenny Harrington. Robotaxis Can’t Starve It",
+  "time": "2026-12-11T14:11:27Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:59a23c86-d949-3bd8-9f91-4bd5b778dae6",
+  "title": "Anthropic Stock At $116: Is The Index Buying Priced In?",
+  "time": "2026-12-11T14:15:56Z",
+  "tags": []
  }
 ]
