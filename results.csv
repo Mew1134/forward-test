@@ -152,3 +152,15 @@ date,symbol,entry_time,entry,stop,target,outcome,R,news_count,news_tags
 2026-12-15,QQQ,,,,,no_signal,0,,
 2026-12-15,SPY,,,,,no_signal,0,,
 2026-12-15,TSLA,,,,,no_signal,0,,
+2026-12-16,AAPL,10:10 AM,326.68,324.92,328.44,stop,-1.0,10,analyst|capital|earnings|legal|macro|people
+2026-12-16,AMD,1:40 PM,446.11,440.6,451.62,target,1.0,9,analyst|capital|earnings|macro|people
+2026-12-16,AMZN,1:50 PM,249.72,248.29,251.15,close,0.26,11,capital|deal|earnings|people
+2026-12-16,ARXS,1:50 PM,54.04,53.6,54.48,target,1.0,0,
+2026-12-16,GOOGL,11:55 AM,263.58,261.88,265.28,target,1.0,15,deal|earnings|halt|legal|people
+2026-12-16,META,10:20 AM,676.58,669.02,684.14,stop,-1.0,9,capital|deal|earnings|halt|legal|people
+2026-12-16,MSFT,12:45 PM,425.89,423.0,428.78,stop,-1.0,14,analyst|capital|deal|earnings|legal|macro|people|risk
+2026-12-16,NVDA,,,,,no_signal,0,,
+2026-12-16,QNT,,,,,no_signal,0,,
+2026-12-16,QQQ,1:50 PM,639.23,634.86,643.6,close,-0.09,4,macro
+2026-12-16,SPY,11:50 AM,692.74,691.61,693.87,target,1.0,4,earnings|macro
+2026-12-16,TSLA,,,,,no_signal,0,,
