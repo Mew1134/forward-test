@@ -164,3 +164,14 @@ date,symbol,entry_time,entry,stop,target,outcome,R,news_count,news_tags
 2026-12-16,QQQ,1:50 PM,639.23,634.86,643.6,close,-0.09,4,macro
 2026-12-16,SPY,11:50 AM,692.74,691.61,693.87,target,1.0,4,earnings|macro
 2026-12-16,TSLA,,,,,no_signal,0,,
+2026-12-17,AAPL,10:05 AM,327.38,326.14,328.62,target,1.0,8,capital|deal|earnings|macro
+2026-12-17,AMD,9:50 AM,485.43,478.37,492.49,target,1.0,7,analyst|deal|earnings|legal|macro|people
+2026-12-17,AMZN,9:50 AM,256.77,255.17,258.37,target,1.0,8,capital|deal|earnings|halt|legal|macro|people
+2026-12-17,GOOGL,9:50 AM,275.21,272.38,278.04,target,1.0,7,analyst|capital|earnings|macro|people|regulatory
+2026-12-17,META,9:50 AM,708.99,694.85,723.13,close,-0.36,6,deal|earnings|halt|legal|people
+2026-12-17,MSFT,10:30 AM,437.03,434.11,439.95,target,1.0,9,analyst|capital|deal|earnings|halt|macro|people
+2026-12-17,NVDA,9:50 AM,134.57,132.88,136.26,stop,-1.0,6,deal|earnings|macro
+2026-12-17,QNT,3:00 PM,57.55,56.39,58.71,close,0.57,2,deal
+2026-12-17,QQQ,9:50 AM,656.77,652.58,660.96,target,1.0,5,earnings|macro
+2026-12-17,SPY,9:50 AM,710.0,706.79,713.21,target,1.0,8,capital|earnings|macro
+2026-12-17,TSLA,9:50 AM,377.83,373.57,382.09,stop,-1.0,12,analyst|deal|earnings|legal|macro|people
