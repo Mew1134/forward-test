@@ -133,6 +133,119 @@
   "tags": []
  },
  {
+  "ticker": "AAPL",
+  "id": "rss:e9caecdf-e0c5-3f73-ae54-19bd3a8994ff",
+  "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
+  "time": "2026-12-24T14:30:30Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:b4137648-4a8e-4d78-9848-1e9c5b8d164f",
+  "title": "Wow, it's the Dow back above 50K — what investors should glean from this rally",
+  "time": "2026-12-24T14:39:53Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:c318d527-98a7-4c0a-bf2f-45186aab3874",
+  "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+  "time": "2026-12-24T14:45:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:9a7b7082-d0f7-4965-ae73-bd568186d814",
+  "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+  "time": "2026-12-24T14:57:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:bad0a6c6-c12c-4211-bedc-07570c19d02d",
+  "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
+  "time": "2026-12-24T15:07:21Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:66fc0d7f-7bd1-37a5-8f19-9d42158913ba",
+  "title": "Nvidia Made $94 Billion More Than Apple and Is Worth $1.6 Trillion Less",
+  "time": "2026-12-24T15:37:29Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:42b290c5-9933-3fb1-bc8d-b2c5b8455969",
+  "title": "Michael Burry Ditched His Nvidia Calls and Bought Broadcom",
+  "time": "2026-12-24T15:53:41Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:3e7d7c2e-2d4c-38c5-a59e-3c04cfa2f46e",
+  "title": "How Long Has The KOMP ETF Taken To Recover?",
+  "time": "2026-12-24T16:45:05Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:257fd5be-d95b-38d4-afd9-e7b5626f8ec1",
+  "title": "Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App",
+  "time": "2026-12-24T17:06:00Z",
+  "tags": [
+   "capital"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:b5929451-ed0e-32f5-aaaf-3888b356bdde",
+  "title": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI",
+  "time": "2026-12-24T17:28:07Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:b1a62c74-1452-337d-872e-b52a56b890a2",
+  "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
+  "time": "2026-12-24T17:38:28Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:43fdfbbe-5281-3236-b83a-450d78f16341",
+  "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
+  "time": "2026-12-24T17:38:44Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:0ef28540-9360-4616-943a-e80d811f41ea",
+  "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+  "time": "2026-12-24T18:24:43Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:d72d3de1-598e-360a-931d-1d01036466e5",
+  "title": "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?",
+  "time": "2026-12-24T18:32:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:2ce0828a-c2e6-48f8-aba2-32904542e40a",
+  "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+  "time": "2026-12-24T18:35:40Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
   "ticker": "AMD",
   "id": "rss:67d1090e-62e4-3bd5-b56f-bacb4165413b",
   "title": "‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside",
@@ -277,6 +390,84 @@
   "id": "rss:b3dd424f-5bac-3f38-b99d-9690cb2f77a0",
   "title": "‘Broadcom Is a Natural Winner as NVIDIA’s Reign Fades,’ Says Michael Burry. The Stock Is Up 28% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in AVGO",
   "time": "2026-12-24T14:08:05Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:e9caecdf-e0c5-3f73-ae54-19bd3a8994ff",
+  "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
+  "time": "2026-12-24T14:30:30Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:0f827c2f-32c9-393e-aa71-f400af21ce3b",
+  "title": "Prediction: The Biggest Stock Market Surprise of 2027 Could Be AMD",
+  "time": "2026-12-24T14:33:47Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:c10897cb-5ee3-340c-8d1e-18d378475487",
+  "title": "What Is Broadcom No Longer Telling You?",
+  "time": "2026-12-24T14:41:40Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:fa2ed034-4742-379f-b3be-e2a7d6ea9383",
+  "title": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver?",
+  "time": "2026-12-24T14:50:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:0343b7a2-3e26-3cb1-9010-df687eadb4f6",
+  "title": "‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
+  "time": "2026-12-24T14:53:52Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:493ffa16-0ced-3286-a17f-5b344ff41369",
+  "title": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year",
+  "time": "2026-12-24T15:51:04Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:04bc8b59-2039-3c49-9005-bfec9a42ae46",
+  "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
+  "time": "2026-12-24T17:57:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:b5290877-ed48-3605-8a7e-1e0e31c9fe84",
+  "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
+  "time": "2026-12-24T18:32:21Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:2ce0828a-c2e6-48f8-aba2-32904542e40a",
+  "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+  "time": "2026-12-24T18:35:40Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:1cec4924-03d5-347a-8bb7-5306b53831ed",
+  "title": "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins?",
+  "time": "2026-12-24T18:50:55Z",
   "tags": []
  },
  {
@@ -429,6 +620,131 @@
   "time": "2026-12-24T14:27:56Z",
   "tags": [
    "people"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:c318d527-98a7-4c0a-bf2f-45186aab3874",
+  "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+  "time": "2026-12-24T14:45:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:982fa9c8-f544-3263-879b-efc0ee4dd50d",
+  "title": "Amazon Is Up Nearly 18% This Year and Jim Cramer Still Thinks It’s One of the Cheapest Stocks in the Market",
+  "time": "2026-12-24T14:47:08Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:bad0a6c6-c12c-4211-bedc-07570c19d02d",
+  "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
+  "time": "2026-12-24T15:07:21Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:17cdb76e-ab38-3aed-95a0-818201207dc9",
+  "title": "Billionaire Philippe Laffont Opened a $1.15 Billion Position in This E-Commerce Stock Ahead of the Holiday Shopping Season",
+  "time": "2026-12-24T15:33:11Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:57b2eaf1-4b2a-3982-ab99-08f8f2ff518d",
+  "title": "$10,000 in Amazon Stock vs. $10,000 in MELI: Which Could Be Worth More by 2030?",
+  "time": "2026-12-24T15:33:37Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:106b8935-8796-33a3-ab63-ace0d393ff77",
+  "title": "Should I Buy Constellation Energy Stock After Its Fall?",
+  "time": "2026-12-24T16:00:38Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:b0e66a1c-c9fe-3af3-9e48-f5080eb15f40",
+  "title": "Perplexity Seeks Appeal In Battle With Amazon",
+  "time": "2026-12-24T16:19:59Z",
+  "tags": [
+   "legal",
+   "risk"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:5599ba0d-5a25-3b9a-b046-7b52467b951d",
+  "title": "What Can Make Netflix Stock A Buy?",
+  "time": "2026-12-24T16:30:16Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:8fe96dae-db6c-32e1-a5ba-bcdfa1e11088",
+  "title": "Microsoft Has More Demand Than It Can Supply",
+  "time": "2026-12-24T16:35:28Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:fe4a398f-268c-3677-8628-e408704442cc",
+  "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
+  "time": "2026-12-24T16:47:17Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:da3b669f-1fce-33f8-a3ab-d6bd3945e1c2",
+  "title": "Own Amazon For Anthropic? Its Stock Has Paid Little",
+  "time": "2026-12-24T17:35:04Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:91b024b6-9386-3c0b-9885-df5620955e5e",
+  "title": "Amazon and Uber Get Legal Relief Over NYC Delivery Rules",
+  "time": "2026-12-24T17:38:41Z",
+  "tags": [
+   "legal"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:0ef28540-9360-4616-943a-e80d811f41ea",
+  "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+  "time": "2026-12-24T18:24:43Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:2ce0828a-c2e6-48f8-aba2-32904542e40a",
+  "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+  "time": "2026-12-24T18:35:40Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:bf2201c1-5078-38a7-a022-b069f622eea5",
+  "title": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
+  "time": "2026-12-24T18:39:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:a9c5ea24-3745-307d-971e-fce1147d0e08",
+  "title": "Beloved toy retailer's comeback draws cheers from billionaire twins",
+  "time": "2026-12-24T20:00:00Z",
+  "tags": [
+   "risk"
   ]
  },
  {
@@ -588,6 +904,136 @@
   ]
  },
  {
+  "ticker": "GOOGL",
+  "id": "rss:fafc355d-89c8-471a-9564-b51155134cc8",
+  "title": "OpenAI resumes testing AI model whose agents created 'daughter,' held wedding",
+  "time": "2026-12-24T15:54:32Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:106b8935-8796-33a3-ab63-ace0d393ff77",
+  "title": "Should I Buy Constellation Energy Stock After Its Fall?",
+  "time": "2026-12-24T16:00:38Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:35bb6fec-7061-32db-ad10-015041f802ce",
+  "title": "Dow jumps 400 points, Wall Street posts winning week as investors bet on Santa rally",
+  "time": "2026-12-24T16:04:24Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:35bd4f00-e2d0-3d4f-b14f-d2f3d095f2bf",
+  "title": "Own Fervo Energy? Its Loan Isn't Closed Yet",
+  "time": "2026-12-24T16:05:05Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:7f9d393e-40ab-337f-9f9c-e941c3cb6d71",
+  "title": "TeraWulf (WULF) Shares Climbed, What Is Behind The Latest Attention?",
+  "time": "2026-12-24T16:08:09Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:24d83061-9888-3e3d-bb5e-4f3c8f993552",
+  "title": "A $21 Billion Fund Has 45% of Its Stock Portfolio in Alphabet. The Stock Has Slid 15% Since Sept. 30",
+  "time": "2026-12-24T16:23:36Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:7c4631c6-cb15-3a77-aa35-6c6b6a4bbcbd",
+  "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High",
+  "time": "2026-12-24T16:24:41Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:8fe96dae-db6c-32e1-a5ba-bcdfa1e11088",
+  "title": "Microsoft Has More Demand Than It Can Supply",
+  "time": "2026-12-24T16:35:28Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:3e7d7c2e-2d4c-38c5-a59e-3c04cfa2f46e",
+  "title": "How Long Has The KOMP ETF Taken To Recover?",
+  "time": "2026-12-24T16:45:05Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:8d35b632-419c-36f1-9a46-7ecbe74b660d",
+  "title": "Michael Burry Is Loading Up on Broadcom, “a Natural Winner as Nvidia’s Reign Fades.” Is He Right?",
+  "time": "2026-12-24T17:20:14Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:98bb7764-f88e-3f65-8b10-e4c804a01f09",
+  "title": "Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off",
+  "time": "2026-12-24T17:38:21Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:b1a62c74-1452-337d-872e-b52a56b890a2",
+  "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
+  "time": "2026-12-24T17:38:28Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:43fdfbbe-5281-3236-b83a-450d78f16341",
+  "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
+  "time": "2026-12-24T17:38:44Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:8bb95f58-de28-385b-9a3e-2049fb763160",
+  "title": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
+  "time": "2026-12-24T17:56:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:0ef28540-9360-4616-943a-e80d811f41ea",
+  "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+  "time": "2026-12-24T18:24:43Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:2ce0828a-c2e6-48f8-aba2-32904542e40a",
+  "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+  "time": "2026-12-24T18:35:40Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:aeb7f1d7-e843-3a56-8dd6-d13d9e8b5352",
+  "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+  "time": "2026-12-24T19:05:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:7ff3cc43-f6ed-3489-b2d3-ea66b80cd18a",
+  "title": "Palantir Stock Hinges On Contracts, Not Sales Growth",
+  "time": "2026-12-24T19:45:15Z",
+  "tags": []
+ },
+ {
   "ticker": "META",
   "id": "rss:43822096-3c61-3a0e-b8d8-b2d18b52f4f1",
   "title": "Sell iShares Tech ETF (IGM) 15% Below Its High?",
@@ -742,6 +1188,134 @@
   ]
  },
  {
+  "ticker": "META",
+  "id": "rss:c318d527-98a7-4c0a-bf2f-45186aab3874",
+  "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+  "time": "2026-12-24T14:45:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:9a7b7082-d0f7-4965-ae73-bd568186d814",
+  "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+  "time": "2026-12-24T14:57:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:fca7dfd1-bfec-3a9f-839f-504c4b592dce",
+  "title": "European Equities Rise in Thursday Trading; Altria, Japan Tobacco Extend Deadline for Imperial Brands Bid",
+  "time": "2026-12-24T14:59:10Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:fafc355d-89c8-471a-9564-b51155134cc8",
+  "title": "OpenAI resumes testing AI model whose agents created 'daughter,' held wedding",
+  "time": "2026-12-24T15:54:32Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:c6799445-46d8-4da8-9c6d-82acea47c405",
+  "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
+  "time": "2026-12-24T16:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:35bb6fec-7061-32db-ad10-015041f802ce",
+  "title": "Dow jumps 400 points, Wall Street posts winning week as investors bet on Santa rally",
+  "time": "2026-12-24T16:04:24Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:afe3d6fa-55b6-3e65-8fca-a810744161ab",
+  "title": "Meta Platforms (META) Shares Soared Following Launch of Consumer AI Agent Muse",
+  "time": "2026-12-24T16:13:24Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "META",
+  "id": "rss:8329cb26-5c55-33ea-ab28-141d6108d730",
+  "title": "Investor Sentiment Lifted Meta Platforms (META) Shares Following Rapid Adoption of Muse AI Agent",
+  "time": "2026-12-24T16:29:05Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:3e7d7c2e-2d4c-38c5-a59e-3c04cfa2f46e",
+  "title": "How Long Has The KOMP ETF Taken To Recover?",
+  "time": "2026-12-24T16:45:05Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:fe4a398f-268c-3677-8628-e408704442cc",
+  "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
+  "time": "2026-12-24T16:47:17Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:7abe6fe5-394a-3346-85b8-c64e502763de",
+  "title": "Top Midday Stories: Singapore to Charge Firm in Nvidia Chip Probe; SpaceX Lifts Starlink Speed Cap in Ukraine",
+  "time": "2026-12-24T16:54:12Z",
+  "tags": [
+   "legal"
+  ]
+ },
+ {
+  "ticker": "META",
+  "id": "rss:5f24bc82-5d63-3a88-9b91-2e72e5d5e952",
+  "title": "When Do I Have to Start Taking IRA Withdrawals?",
+  "time": "2026-12-24T16:55:24Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:432f43e3-f138-3bff-a950-20aeb22f4600",
+  "title": "Sector Update: Tech Stocks Mixed Thursday Afternoon",
+  "time": "2026-12-24T16:58:42Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:18952db8-66a8-303d-89b6-f5523b1c5161",
+  "title": "Worrying News For Meta Stock Fans",
+  "time": "2026-12-24T17:37:40Z",
+  "tags": [
+   "legal",
+   "halt"
+  ]
+ },
+ {
+  "ticker": "META",
+  "id": "rss:b1a62c74-1452-337d-872e-b52a56b890a2",
+  "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
+  "time": "2026-12-24T17:38:28Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "META",
+  "id": "rss:43fdfbbe-5281-3236-b83a-450d78f16341",
+  "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
+  "time": "2026-12-24T17:38:44Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:0ef28540-9360-4616-943a-e80d811f41ea",
+  "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+  "time": "2026-12-24T18:24:43Z",
+  "tags": []
+ },
+ {
   "ticker": "MSFT",
   "id": "rss:ac49122d-e046-340a-ba4d-9d5edbc10e03",
   "title": "GameStop vs. MercadoLibre: Which Stock Is a Better Buy for 2027?",
@@ -891,6 +1465,125 @@
   "id": "rss:b4756dab-ffd7-3a47-be3e-c0613a5abd8c",
   "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks",
   "time": "2026-12-24T14:25:38Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:c318d527-98a7-4c0a-bf2f-45186aab3874",
+  "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+  "time": "2026-12-24T14:45:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:8beb5ad8-3899-3bbd-8af7-cfe0490b8801",
+  "title": "AI picks 3 stocks to buy for 2027 and not touch for the rest of the year",
+  "time": "2026-12-24T14:50:36Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:9a7b7082-d0f7-4965-ae73-bd568186d814",
+  "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+  "time": "2026-12-24T14:57:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:304f6fc7-1f0a-364e-a9a9-5eb79e7f4c04",
+  "title": "Microsoft (MSFT) Rents US Data Center AI Capacity To Chinese Firms",
+  "time": "2026-12-24T15:10:19Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:8403ddf8-12b9-374d-9a5a-deabe44fd7db",
+  "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
+  "time": "2026-12-24T15:23:52Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:9e1cbc13-45d6-3aa9-b96d-f981a8243362",
+  "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.",
+  "time": "2026-12-24T15:24:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:23534ec3-c99c-30bb-9908-20549ed49f30",
+  "title": "SSNC vs. MSFT: Which Stock Should Value Investors Buy Now?",
+  "time": "2026-12-24T15:40:03Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:c6799445-46d8-4da8-9c6d-82acea47c405",
+  "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
+  "time": "2026-12-24T16:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:9b225e06-e002-39c9-8459-49ee780458e3",
+  "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027",
+  "time": "2026-12-24T16:04:49Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:440b9f67-4538-311c-a5a6-1932fd6d2aaf",
+  "title": "How Much Further Could HubSpot Stock Fall?",
+  "time": "2026-12-24T16:05:05Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:5ce11980-054e-3cae-a173-02713b6ab2a9",
+  "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
+  "time": "2026-12-24T16:08:10Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:8fe96dae-db6c-32e1-a5ba-bcdfa1e11088",
+  "title": "Microsoft Has More Demand Than It Can Supply",
+  "time": "2026-12-24T16:35:28Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:a285b7bb-2564-387c-969f-9e9f151a5d91",
+  "title": "OpenAI's Latest Experiment Takes a Surprising Turn",
+  "time": "2026-12-24T16:46:18Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:2046ae88-1419-3835-a6ce-228eabd8d4f9",
+  "title": "Nvidia Can “Do 20 Bucks a Share in Earnings in 2028” Without China, per Brad Gerstner. Time to Buy?",
+  "time": "2026-12-24T17:16:30Z",
+  "tags": [
+   "earnings",
+   "people"
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:da3b669f-1fce-33f8-a3ab-d6bd3945e1c2",
+  "title": "Own Amazon For Anthropic? Its Stock Has Paid Little",
+  "time": "2026-12-24T17:35:04Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:0ef28540-9360-4616-943a-e80d811f41ea",
+  "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+  "time": "2026-12-24T18:24:43Z",
   "tags": []
  },
  {
@@ -1046,6 +1739,154 @@
   "tags": []
  },
  {
+  "ticker": "NVDA",
+  "id": "rss:cad40da2-b986-3931-871b-beb124e5c3e1",
+  "title": "Organigram Gets the Green Light to Buy Aurora Cannabis",
+  "time": "2026-12-24T18:02:15Z",
+  "tags": [
+   "deal"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:70a14c01-e912-3fbf-9843-bb03019c5058",
+  "title": "Forget Nvidia: Super Micro Has More Riding on SpaceX’s $250 Billion Chip Plan",
+  "time": "2026-12-24T18:06:23Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:ea41a5ab-9d00-3f67-bac2-efba87c6a9fe",
+  "title": "Better Neocloud Stock for 2027: Nebius vs. CoreWeave",
+  "time": "2026-12-24T18:10:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:39574447-278d-31da-89e3-fdd5e00adfff",
+  "title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
+  "time": "2026-12-24T18:11:50Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:318f3de6-d5b5-351a-bf65-d2d79e80d08d",
+  "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)",
+  "time": "2026-12-24T18:20:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:ba325221-3ef6-42e8-a9ce-faafbbfb1dea",
+  "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
+  "time": "2026-12-24T18:29:18Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:b5290877-ed48-3605-8a7e-1e0e31c9fe84",
+  "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
+  "time": "2026-12-24T18:32:21Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:12fd6c31-5dbb-4866-9ae9-61c8c30f9a25",
+  "title": "Trump says he'll sign sweeping AI chips export bill: Report",
+  "time": "2026-12-24T18:33:42Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:2ce0828a-c2e6-48f8-aba2-32904542e40a",
+  "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+  "time": "2026-12-24T18:35:40Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:e729067e-1941-4cea-8966-ca15ae088a65",
+  "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
+  "time": "2026-12-24T18:37:27Z",
+  "tags": [
+   "legal",
+   "people"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:1965acfe-4651-3d6e-adba-2fbc2c845835",
+  "title": "5 Reasons Why Energy Transfer Is My Favorite High-Yield Dividend Stock for 2027",
+  "time": "2026-12-24T18:50:02Z",
+  "tags": [
+   "capital"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:1cec4924-03d5-347a-8bb7-5306b53831ed",
+  "title": "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins?",
+  "time": "2026-12-24T18:50:55Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:3a206cfd-302d-3400-9e15-f892352b43ed",
+  "title": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
+  "time": "2026-12-24T19:00:00Z",
+  "tags": [
+   "earnings",
+   "analyst",
+   "deal"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:aeb7f1d7-e843-3a56-8dd6-d13d9e8b5352",
+  "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+  "time": "2026-12-24T19:05:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:853b4fe0-41f2-322f-b71a-d4e5909808a6",
+  "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
+  "time": "2026-12-24T19:18:20Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:cca12d96-696b-34c9-b6ce-771b5dff5907",
+  "title": "Should You Buy Main Street Capital Stock Nearly 14% Below Its Record High After Its Latest Dividend Raise?",
+  "time": "2026-12-24T19:20:03Z",
+  "tags": [
+   "capital"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:0cc20d30-0c55-3d61-9d01-87cda4264e02",
+  "title": "This Crypto Executive Just Warned That New AI Stock Listings Could Prolong the Crypto Market Slump. Here's What to Buy Now.",
+  "time": "2026-12-24T19:20:03Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:c611dc42-59c6-3110-866c-438a95e23dd7",
+  "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
+  "time": "2026-12-24T19:35:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:6d5c274e-f523-334e-a51e-6ea595734213",
+  "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
+  "time": "2026-12-24T20:02:34Z",
+  "tags": []
+ },
+ {
   "ticker": "QNT",
   "id": "rss:50a1a00f-818f-3679-ad18-72984238e9eb",
   "title": "Why Bank of America Calls Quantinuum (QNT) “Current Performance Leader”",
@@ -1127,6 +1968,20 @@
   "tags": [
    "deal"
   ]
+ },
+ {
+  "ticker": "QQQ",
+  "id": "rss:661abf53-7bee-30a2-998b-edeb30639e77",
+  "title": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
+  "time": "2026-12-24T16:50:12Z",
+  "tags": []
+ },
+ {
+  "ticker": "QQQ",
+  "id": "rss:c4f94090-e186-3798-85a3-1c289767f95f",
+  "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
+  "time": "2026-12-24T17:12:08Z",
+  "tags": []
  },
  {
   "ticker": "SPY",
@@ -1227,6 +2082,41 @@
   "tags": [
    "deal",
    "macro"
+  ]
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:ea220201-1fe2-3d42-8d4d-8976977723c2",
+  "title": "Every $1,000 Put Into Williams-Sonoma a Decade Ago Is Worth More Than $8,000, and That’s After a 30% Drop in Seven Weeks",
+  "time": "2026-12-24T14:38:11Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:2431c07d-842d-3f25-99c8-c8e67fd1736c",
+  "title": "Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027",
+  "time": "2026-12-24T15:44:33Z",
+  "tags": [
+   "earnings",
+   "capital"
+  ]
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:5f24bc82-5d63-3a88-9b91-2e72e5d5e952",
+  "title": "When Do I Have to Start Taking IRA Withdrawals?",
+  "time": "2026-12-24T16:55:24Z",
+  "tags": []
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:0fdd2472-160c-3d5c-bff5-02a52b61cbd5",
+  "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+  "time": "2026-12-24T17:13:25Z",
+  "tags": [
+   "people"
   ]
  },
  {
@@ -1370,5 +2260,165 @@
   "title": "Who is responsible when a car with no steering wheel crashes?",
   "time": "2026-12-24T14:15:47Z",
   "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:5f42bb3f-5862-3704-b9c2-8263aaa62bec",
+  "title": "A Travis Kalanick Return “Could Be Worth 15 Points” in Uber Stock, per Josh Brown. Uber’s Business Isn’t the Problem",
+  "time": "2026-12-24T14:21:09Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:fca980b8-4cea-3d37-8d24-f505108e88f4",
+  "title": "Robinhood CEO Vlad Tenev could earn $17 billion in Musk-style pay deal",
+  "time": "2026-12-24T14:36:32Z",
+  "tags": [
+   "deal",
+   "people"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:654f9dcf-a597-395e-9546-53e7abc43c46",
+  "title": "Elon Musk Just Said He’d Be ‘Disappointed’ if Solar Isn’t in Volume Production Within 12 Months. Here’s What It Means for a 65-Year-Old With $200,000 in Tesla",
+  "time": "2026-12-24T14:51:33Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:5d68e8ef-abd7-36f9-bef1-32ad4d4e195d",
+  "title": "Vlad Tenev’s $17 Billion Robinhood Award Needs HOOD Stock at $834",
+  "time": "2026-12-24T14:52:44Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:9a7b7082-d0f7-4965-ae73-bd568186d814",
+  "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+  "time": "2026-12-24T14:57:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:22ccf008-3c74-418b-9ca3-4967c1cbf78c",
+  "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
+  "time": "2026-12-24T15:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:5d759abe-d74f-3719-a0b8-6722a602d8cd",
+  "title": "A Major Breakthrough Could Change the Future of Tesla Stock",
+  "time": "2026-12-24T15:04:05Z",
+  "tags": [
+   "deal"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:5207ad4d-bce0-43fe-834d-2dafc67a7ec6",
+  "title": "Tesla's Cybercab turns a $29,990 car into recurring revenue",
+  "time": "2026-12-24T15:13:57Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:709465ee-5d61-3e1a-9853-c4c5bec6b922",
+  "title": "Robinhood chief executive lands potential $17 billion pay package",
+  "time": "2026-12-24T15:16:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:3a1fc85e-82a3-339f-8d44-ed98d2d53cc9",
+  "title": "Tesla at $392: Still My Most Annoying, Unshakeable Buy",
+  "time": "2026-12-24T15:39:26Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:810e56a6-b29b-4bdd-b8e2-1477a1c3d9b6",
+  "title": "Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
+  "time": "2026-12-24T16:01:48Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:03316865-f59d-3e97-bdfe-3550f434d520",
+  "title": "Tesla’s First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black — Sees SpaceX Merger Talks Resuming After New Year",
+  "time": "2026-12-24T16:31:48Z",
+  "tags": [
+   "deal",
+   "people"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:a24f2347-3dd6-3513-8f61-e0bb650e513b",
+  "title": "The Grinch's Portfolio: 3 Stocks to Consider Shorting in the New Year",
+  "time": "2026-12-24T16:40:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:9abd7385-8583-3fc0-ae78-7e07128099b0",
+  "title": "Should You Pay $400 for a Share of Tesla Before 2027?",
+  "time": "2026-12-24T16:40:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:661abf53-7bee-30a2-998b-edeb30639e77",
+  "title": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
+  "time": "2026-12-24T16:50:12Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:d4a1be03-e459-3810-aa26-f8789b2d8fa0",
+  "title": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years",
+  "time": "2026-12-24T17:00:06Z",
+  "tags": [
+   "capital"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:153b2d8e-9ca5-3d1d-b46a-afcbc4389547",
+  "title": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
+  "time": "2026-12-24T17:27:55Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:a84138b6-9eae-3965-97fe-22b9f808dd39",
+  "title": "Elon Musk Delivers on Major Tesla Promise Before 2027",
+  "time": "2026-12-24T17:38:30Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:173bd477-44ff-3d8b-81bd-1450814c29cb",
+  "title": "Tesla Delivers First $29,990 Cybercab to Private Customer",
+  "time": "2026-12-24T17:38:34Z",
+  "tags": [
+   "legal"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:de69d906-cef9-3eb5-9ec3-1b67d7736e3c",
+  "title": "‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
+  "time": "2026-12-24T17:55:46Z",
+  "tags": [
+   "deal"
+  ]
  }
 ]
