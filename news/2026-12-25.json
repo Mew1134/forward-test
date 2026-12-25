@@ -155,6 +155,20 @@
   "tags": []
  },
  {
+  "ticker": "AAPL",
+  "id": "rss:ae399cca-b7f5-3c1c-8bc1-b151d9c7063f",
+  "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+  "time": "2026-12-25T14:34:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:b538fd37-5c22-35e0-bee6-24874e563b00",
+  "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
+  "time": "2026-12-25T18:03:01Z",
+  "tags": []
+ },
+ {
   "ticker": "AMD",
   "id": "rss:c10897cb-5ee3-340c-8d1e-18d378475487",
   "title": "What Is Broadcom No Longer Telling You?",
@@ -279,6 +293,41 @@
   "tags": []
  },
  {
+  "ticker": "AMD",
+  "id": "rss:93ac6044-aa90-3859-b3e8-ed25b0849707",
+  "title": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow?",
+  "time": "2026-12-25T15:03:19Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:cb078b18-e63e-3ccf-80b4-fbd7a9921515",
+  "title": "HPE vs. AMD: Which Stock Is the Better Value Option?",
+  "time": "2026-12-25T15:40:03Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:5d6f9908-fa5c-384e-ae9c-de9eedd218da",
+  "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+  "time": "2026-12-25T15:57:38Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:bfed9380-c02c-32bb-a01a-2309b228b0a6",
+  "title": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
+  "time": "2026-12-25T16:05:12Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:760f1b7b-acbd-3a17-999d-1ce45f3d45be",
+  "title": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+  "time": "2026-12-25T17:47:51Z",
+  "tags": []
+ },
+ {
   "ticker": "AMZN",
   "id": "rss:da3b669f-1fce-33f8-a3ab-d6bd3945e1c2",
   "title": "Own Amazon For Anthropic? Its Stock Has Paid Little",
@@ -374,6 +423,13 @@
  },
  {
   "ticker": "AMZN",
+  "id": "rss:4d7c1ba4-a490-33a2-9b03-88a88ac02b70",
+  "title": "MercadoLibre Is Down 22.5% in 2026. Brazil’s New 5% Digital Tax Lands in April",
+  "time": "2026-12-25T11:19:05Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
   "id": "rss:9a8fde8d-1597-3faa-8abe-994de498cb58",
   "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
   "time": "2026-12-25T11:37:15Z",
@@ -411,6 +467,13 @@
  },
  {
   "ticker": "AMZN",
+  "id": "rss:20ff41eb-fbfa-387e-a513-a8fac1b7bd15",
+  "title": "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn’t own any of them",
+  "time": "2026-12-25T12:28:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
   "id": "rss:bd66eef3-e6ff-3fcf-aa8e-d23553dd0ccd",
   "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
   "time": "2026-12-25T12:32:01Z",
@@ -428,6 +491,36 @@
   "id": "rss:5bdd463b-e482-3eb3-9372-28a16bba1b55",
   "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
   "time": "2026-12-25T14:26:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:38b53ae2-b928-372f-bf9a-e5e44534d1cf",
+  "title": "X-Energy's Q3: An Early Permit and a 12-Unit Deal",
+  "time": "2026-12-25T15:35:31Z",
+  "tags": [
+   "deal"
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:54009f78-8c6b-383f-b0d2-8f8366516671",
+  "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+  "time": "2026-12-25T15:38:42Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:9e22a9d4-5ac4-3f0d-9448-ad4c0ef52bcb",
+  "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+  "time": "2026-12-25T16:28:08Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:b2532521-78dd-3307-bf82-8cf5c71db807",
+  "title": "“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging",
+  "time": "2026-12-25T18:02:49Z",
   "tags": []
  },
  {
@@ -581,6 +674,50 @@
   "tags": []
  },
  {
+  "ticker": "GOOGL",
+  "id": "rss:1ff5afc4-13fc-39f2-af62-86bca0d2eb14",
+  "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
+  "time": "2026-12-25T14:37:19Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:e95971a6-cff5-3ffb-9063-698ce8407389",
+  "title": "NIQ Q3: Google Partnership and a New Buyback",
+  "time": "2026-12-25T14:42:49Z",
+  "tags": [
+   "capital"
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:8cfb5cdd-284d-325f-9db3-6f3433e96a47",
+  "title": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
+  "time": "2026-12-25T16:07:57Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:390c97db-1240-3710-8ba3-6409b3cf81bb",
+  "title": "Prediction: This Stock Could Double by the End of 2027",
+  "time": "2026-12-25T17:04:15Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:150d4d28-a62f-3f09-8d0d-f991b3b3fcc7",
+  "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+  "time": "2026-12-25T18:35:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:09b20f7b-2ec9-3d50-86ba-030d74dbea9f",
+  "title": "Michael Burry is buying a chip supplier to Google",
+  "time": "2026-12-25T18:47:00Z",
+  "tags": []
+ },
+ {
   "ticker": "META",
   "id": "rss:3e7d7c2e-2d4c-38c5-a59e-3c04cfa2f46e",
   "title": "How Long Has The KOMP ETF Taken To Recover?",
@@ -724,6 +861,34 @@
   ]
  },
  {
+  "ticker": "META",
+  "id": "rss:ae399cca-b7f5-3c1c-8bc1-b151d9c7063f",
+  "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+  "time": "2026-12-25T14:34:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:9c378776-ab88-3dc5-bece-e31f7d466ae8",
+  "title": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?",
+  "time": "2026-12-25T15:10:24Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:390c97db-1240-3710-8ba3-6409b3cf81bb",
+  "title": "Prediction: This Stock Could Double by the End of 2027",
+  "time": "2026-12-25T17:04:15Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:760f1b7b-acbd-3a17-999d-1ce45f3d45be",
+  "title": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+  "time": "2026-12-25T17:47:51Z",
+  "tags": []
+ },
+ {
   "ticker": "MSFT",
   "id": "rss:2046ae88-1419-3835-a6ce-228eabd8d4f9",
   "title": "Nvidia Can “Do 20 Bucks a Share in Earnings in 2028” Without China, per Brad Gerstner. Time to Buy?",
@@ -856,6 +1021,78 @@
   "id": "rss:62cac2ae-c1fa-3048-92dc-4b9d3cc91018",
   "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
   "time": "2026-12-25T12:37:48Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:0962cb00-f42c-3c40-9e14-5aaca66a35f5",
+  "title": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
+  "time": "2026-12-25T14:50:45Z",
+  "tags": [
+   "earnings",
+   "macro"
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:e7a63277-6b77-3420-9abd-687402faaa73",
+  "title": "Sam Altman: OpenAI Has “Substantially Slowed” Its Capability Gains. That’s a Problem for Microsoft",
+  "time": "2026-12-25T15:50:30Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:3f7916cf-ed4a-38a4-bbff-3915c08f0d36",
+  "title": "Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto?",
+  "time": "2026-12-25T16:07:10Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:8cfb5cdd-284d-325f-9db3-6f3433e96a47",
+  "title": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
+  "time": "2026-12-25T16:07:57Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:9e22a9d4-5ac4-3f0d-9448-ad4c0ef52bcb",
+  "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+  "time": "2026-12-25T16:28:08Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:3c139713-9b00-37fe-8e87-d13dd2b0c457",
+  "title": "VIG Pays Quarterly. WisdomTree’s $16 Billion Dividend Growth ETF Pays Every Month and Has Averaged About 12.5% a Year Since 2013",
+  "time": "2026-12-25T17:33:18Z",
+  "tags": [
+   "capital"
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:760f1b7b-acbd-3a17-999d-1ce45f3d45be",
+  "title": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+  "time": "2026-12-25T17:47:51Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:813bbb21-0fe5-34da-b8e0-21b48b3b50fb",
+  "title": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders",
+  "time": "2026-12-25T17:55:56Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:f7bd2956-b589-306f-b566-4da72c50e7cf",
+  "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+  "time": "2026-12-25T19:07:40Z",
   "tags": []
  },
  {
@@ -994,6 +1231,156 @@
   ]
  },
  {
+  "ticker": "NVDA",
+  "id": "rss:54009f78-8c6b-383f-b0d2-8f8366516671",
+  "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+  "time": "2026-12-25T15:38:42Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:d4eae9c8-9682-3219-8ca2-4f74f7b5720f",
+  "title": "If a Bear Market Is Coming, History Says Investors Who Avoid This 1 Mistake Will Win Out",
+  "time": "2026-12-25T15:50:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:af16046a-2ba8-3770-b6f8-940350bb63cb",
+  "title": "Should NuScale Investors Worry About a Reverse Split in 2027?",
+  "time": "2026-12-25T15:50:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:5d6f9908-fa5c-384e-ae9c-de9eedd218da",
+  "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+  "time": "2026-12-25T15:57:38Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:bfed9380-c02c-32bb-a01a-2309b228b0a6",
+  "title": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
+  "time": "2026-12-25T16:05:12Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:9e22a9d4-5ac4-3f0d-9448-ad4c0ef52bcb",
+  "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+  "time": "2026-12-25T16:28:08Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:813bbb21-0fe5-34da-b8e0-21b48b3b50fb",
+  "title": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders",
+  "time": "2026-12-25T17:55:56Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:b538fd37-5c22-35e0-bee6-24874e563b00",
+  "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
+  "time": "2026-12-25T18:03:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:de1a9870-9f55-3dc6-ae6e-bc116aada78c",
+  "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
+  "time": "2026-12-25T18:03:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:3f51a49c-c8e5-348c-907d-3ac42f5a5472",
+  "title": "Nvidia’s biggest bull resets his stock price target for 2027",
+  "time": "2026-12-25T18:17:00Z",
+  "tags": [
+   "analyst"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:c81d54d5-04c9-33b8-a93c-97111f8b311c",
+  "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+  "time": "2026-12-25T18:17:22Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:eff562ac-4e08-306b-ae96-924d247ad26c",
+  "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
+  "time": "2026-12-25T18:20:32Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:53974aba-b6ce-367f-bb14-da1f7ecb7be3",
+  "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+  "time": "2026-12-25T18:32:33Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:150d4d28-a62f-3f09-8d0d-f991b3b3fcc7",
+  "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+  "time": "2026-12-25T18:35:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:18fd2760-5d8e-3179-b3b0-38b497752ad7",
+  "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan",
+  "time": "2026-12-25T18:36:31Z",
+  "tags": [
+   "legal"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:09b20f7b-2ec9-3d50-86ba-030d74dbea9f",
+  "title": "Michael Burry is buying a chip supplier to Google",
+  "time": "2026-12-25T18:47:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:7bb0d4a4-5e1a-3c46-882f-cff740d6fc31",
+  "title": "The 3 Best Stocks to Buy Before the New Year",
+  "time": "2026-12-25T18:49:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:481b178a-4806-32e9-8193-3bfc507b96c6",
+  "title": "1 Bold Prediction for GE Vernova in 2027",
+  "time": "2026-12-25T19:20:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:4d9dac64-0066-30a1-9a01-bdda83405af1",
+  "title": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
+  "time": "2026-12-25T19:26:02Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:65c4f74d-2728-366b-973f-54256c112963",
+  "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
+  "time": "2026-12-25T19:50:02Z",
+  "tags": []
+ },
+ {
   "ticker": "QQQ",
   "id": "rss:e25c94bb-6dad-3cbb-b320-17019369b5e3",
   "title": "Cliff Cornell and the Truth About Zoomer Wealth",
@@ -1019,6 +1406,13 @@
   "id": "rss:df2ab990-7c4a-3a54-99ad-7b4a8efe18e9",
   "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
   "time": "2026-12-25T11:11:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "QQQ",
+  "id": "rss:e3bd0bc5-c029-33e2-901a-0f27ec616baa",
+  "title": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
+  "time": "2026-12-25T14:36:02Z",
   "tags": []
  },
  {
@@ -1066,6 +1460,29 @@
   "id": "rss:7f884ef8-a820-37fc-9b4e-e21dab234108",
   "title": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
   "time": "2026-12-25T13:36:04Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:e920e85b-9342-3f16-9c0f-8586aaedcfa6",
+  "title": "5 Stocks That Historically Rally After Christmas",
+  "time": "2026-12-25T16:32:57Z",
+  "tags": []
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:a8805861-ec09-3a2b-b889-20fc282d7401",
+  "title": "They Quit Work at 38 in 1991 With $500,000. Thirty Years of Retirement Later, They Still Had About $1 Million",
+  "time": "2026-12-25T16:48:04Z",
+  "tags": []
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:53974aba-b6ce-367f-bb14-da1f7ecb7be3",
+  "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+  "time": "2026-12-25T18:32:33Z",
   "tags": [
    "earnings"
   ]
@@ -1223,5 +1640,28 @@
    "earnings",
    "deal"
   ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:1629be85-cdaa-3a22-8d16-f3eb9990bf51",
+  "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
+  "time": "2026-12-25T16:42:46Z",
+  "tags": [
+   "capital"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:5f05747e-e4c0-3cda-9a9a-330c201762d3",
+  "title": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+  "time": "2026-12-25T17:07:17Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:6ea00e0b-2582-3e3d-9334-c087de3bee01",
+  "title": "Tesla's new $29,990 car comes with an expensive catch",
+  "time": "2026-12-25T19:03:00Z",
+  "tags": []
  }
 ]
