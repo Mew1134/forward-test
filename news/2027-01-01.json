@@ -148,6 +148,47 @@
   "tags": []
  },
  {
+  "ticker": "AAPL",
+  "id": "rss:b0a6d3b2-3d27-37da-87a7-9ac35baf0ada",
+  "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+  "time": "2027-01-01T15:12:44Z",
+  "tags": [
+   "earnings",
+   "people",
+   "macro"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:f8c3c5b7-0657-38c1-ab39-5de65384f14b",
+  "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
+  "time": "2027-01-01T16:07:44Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:1755eb57-54bd-3008-a440-7f798356e204",
+  "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
+  "time": "2027-01-01T17:45:43Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:b105172e-c240-3ef1-84a8-0814f9d7fdfd",
+  "title": "How Much Risk is AI Market Concentration Posing?",
+  "time": "2027-01-01T18:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "AAPL",
+  "id": "rss:c9610477-77c8-3dde-99b3-d885a5800571",
+  "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+  "time": "2027-01-01T19:15:01Z",
+  "tags": []
+ },
+ {
   "ticker": "AMD",
   "id": "rss:4f1098a7-ec94-3677-8741-502b14d2d2aa",
   "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
@@ -291,6 +332,64 @@
   "tags": []
  },
  {
+  "ticker": "AMD",
+  "id": "rss:20b25e0d-ed0e-33b0-86cf-2bdd06ea1d22",
+  "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+  "time": "2027-01-01T14:37:14Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:99550981-4ad9-35ad-a4a4-05169ae0b3a6",
+  "title": "Intel Is Down 61% From Its June High. What Will It Take to Get Back to $140?",
+  "time": "2027-01-01T15:38:05Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:e9db0ecf-4f62-3ba6-be25-5ed14fb4f7ac",
+  "title": "TSMC’s Taiwan Shares Beat Its U.S. Shares 39% to 12% in 2026",
+  "time": "2027-01-01T15:38:47Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:f8d8f6bb-811d-38e8-8ddb-16c2215237eb",
+  "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+  "time": "2027-01-01T16:27:38Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:d926ae8c-cf62-3146-b6f0-0a827c7e235f",
+  "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+  "time": "2027-01-01T17:05:45Z",
+  "tags": [
+   "analyst",
+   "legal"
+  ]
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:1391c5d9-7354-3bdd-a463-52eb131455f0",
+  "title": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+  "time": "2027-01-01T17:07:15Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMD",
+  "id": "rss:1b7215e5-375b-328a-a3d9-9698e204da1c",
+  "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+  "time": "2027-01-01T19:00:08Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
   "ticker": "AMZN",
   "id": "rss:f6f7f243-49c9-3a23-85be-0ccad869f2e6",
   "title": "AI Boom Or Bust? Plan $1 Million For Both",
@@ -432,6 +531,48 @@
   "id": "rss:b586a9d2-719c-3f08-9b1f-ccdac975b314",
   "title": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
   "time": "2027-01-01T14:12:37Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:5dee2cdd-6e23-38e9-bf80-845ea56d0853",
+  "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
+  "time": "2027-01-01T16:35:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:d5629871-5b61-3b29-84ad-742bbf09f75e",
+  "title": "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
+  "time": "2027-01-01T17:11:12Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:b105172e-c240-3ef1-84a8-0814f9d7fdfd",
+  "title": "How Much Risk is AI Market Concentration Posing?",
+  "time": "2027-01-01T18:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:80727cb7-fac4-371b-bb61-95d6c7ed0dc4",
+  "title": "Here Comes 2027: Analysts Choose 3 Top Picks for the New Year",
+  "time": "2027-01-01T19:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:c9610477-77c8-3dde-99b3-d885a5800571",
+  "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+  "time": "2027-01-01T19:15:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "AMZN",
+  "id": "rss:442e6592-846f-38a2-93a6-8f0050431f1b",
+  "title": "1 Reason to Buy Amazon Stock for the New Year",
+  "time": "2027-01-01T20:50:01Z",
   "tags": []
  },
  {
@@ -595,6 +736,91 @@
   "tags": []
  },
  {
+  "ticker": "GOOGL",
+  "id": "rss:770b2196-9212-3b9c-9c74-9755550aa857",
+  "title": "Why SentinelOne Stock Jumped This Week",
+  "time": "2027-01-01T15:30:24Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:5980b00d-3870-3451-a742-4079478e4119",
+  "title": "Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
+  "time": "2027-01-01T15:36:44Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:f3e66b87-8fec-33b3-9d99-b355b2ff980f",
+  "title": "Britain's Warren Buffett, Chris Hohn, Holds Just 12 Stocks in The Children's Investment Fund. Here Are the Most Interesting Ones.",
+  "time": "2027-01-01T16:35:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:15b16794-a96b-3d55-ae4c-6d29a6ff1adb",
+  "title": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit",
+  "time": "2027-01-01T17:07:13Z",
+  "tags": [
+   "risk"
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:23a23b4c-11da-3b27-86f8-2e7846be06d5",
+  "title": "Is Alphabet (GOOGL) Facing A Turning Point After Its $1 Billion AI Settlement?",
+  "time": "2027-01-01T18:07:27Z",
+  "tags": [
+   "deal",
+   "people",
+   "regulatory"
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:4087e163-0ac9-3e55-bc11-431ebe993882",
+  "title": "Billionaire Chris Hohn Has $4.9 Billion Invested in These 2 Railroad Stocks, More Than His Entire Google Stake",
+  "time": "2027-01-01T18:27:01Z",
+  "tags": [
+   "macro"
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:6b0b33c6-e437-38bc-b3da-f163315b213f",
+  "title": "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027",
+  "time": "2027-01-01T18:40:33Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:c9610477-77c8-3dde-99b3-d885a5800571",
+  "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+  "time": "2027-01-01T19:15:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:a0e7673d-cccb-35b4-96bf-b5afc15f47f0",
+  "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+  "time": "2027-01-01T19:20:03Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:81e07fbd-81a2-341e-b28e-018f222b428c",
+  "title": "Gemini Predicts Where Solana Could Be by the End of January",
+  "time": "2027-01-01T19:46:16Z",
+  "tags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "id": "rss:7b57144b-950b-3ad9-af99-574158fae266",
+  "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+  "time": "2027-01-01T20:32:13Z",
+  "tags": []
+ },
+ {
   "ticker": "META",
   "id": "rss:5d182d79-fd1d-3628-b85d-8110d923ce3d",
   "title": "If You Bought $1,000 of Facebook Stock in 2016 and Never Sold, Here’s What You’d Have Today",
@@ -748,6 +974,50 @@
   "tags": []
  },
  {
+  "ticker": "META",
+  "id": "rss:5980b00d-3870-3451-a742-4079478e4119",
+  "title": "Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
+  "time": "2027-01-01T15:36:44Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:1391c5d9-7354-3bdd-a463-52eb131455f0",
+  "title": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+  "time": "2027-01-01T17:07:15Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:6b0b33c6-e437-38bc-b3da-f163315b213f",
+  "title": "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027",
+  "time": "2027-01-01T18:40:33Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:c9610477-77c8-3dde-99b3-d885a5800571",
+  "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+  "time": "2027-01-01T19:15:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "META",
+  "id": "rss:fa0c404c-807e-3654-a6d9-273f8bd40b97",
+  "title": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
+  "time": "2027-01-01T20:07:01Z",
+  "tags": [
+   "legal"
+  ]
+ },
+ {
+  "ticker": "META",
+  "id": "rss:a67a146f-4664-3306-a515-1ffd3690de74",
+  "title": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
+  "time": "2027-01-01T21:05:01Z",
+  "tags": []
+ },
+ {
   "ticker": "MSFT",
   "id": "rss:7fd22eb0-c733-3205-ad3b-31c0ff624fc0",
   "title": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide",
@@ -895,6 +1165,52 @@
   "id": "rss:b586a9d2-719c-3f08-9b1f-ccdac975b314",
   "title": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
   "time": "2027-01-01T14:12:37Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:254e06ec-8a59-3d4e-a536-e0f2a7646cb0",
+  "title": "A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock",
+  "time": "2027-01-01T14:22:47Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:d72588ee-8149-3726-bbf3-6ea79ca66496",
+  "title": "“Big Short” Steve Eisman Warned CoreWeave Could Go Bankrupt—Brad Gerstner Just Called It “Too Cheap to Ignore”",
+  "time": "2027-01-01T15:28:25Z",
+  "tags": [
+   "risk"
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:73f2ffa3-e2d6-36a3-9d63-74c96a2475d2",
+  "title": "$6K/month teaching Microsoft Excel",
+  "time": "2027-01-01T15:34:06Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:1755eb57-54bd-3008-a440-7f798356e204",
+  "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
+  "time": "2027-01-01T17:45:43Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:b105172e-c240-3ef1-84a8-0814f9d7fdfd",
+  "title": "How Much Risk is AI Market Concentration Posing?",
+  "time": "2027-01-01T18:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "MSFT",
+  "id": "rss:c9610477-77c8-3dde-99b3-d885a5800571",
+  "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+  "time": "2027-01-01T19:15:01Z",
   "tags": []
  },
  {
@@ -1049,10 +1365,161 @@
   "tags": []
  },
  {
+  "ticker": "NVDA",
+  "id": "rss:f5502c61-34cd-3576-9956-824234ea35b8",
+  "title": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
+  "time": "2027-01-01T16:26:02Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:5dee2cdd-6e23-38e9-bf80-845ea56d0853",
+  "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
+  "time": "2027-01-01T16:35:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:f3e66b87-8fec-33b3-9d99-b355b2ff980f",
+  "title": "Britain's Warren Buffett, Chris Hohn, Holds Just 12 Stocks in The Children's Investment Fund. Here Are the Most Interesting Ones.",
+  "time": "2027-01-01T16:35:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:ed920bd1-a96a-34ed-a68f-83cd56277375",
+  "title": "3 Reasons to Buy Viking Therapeutics Before 2027 -- and 1 Reason to Wait",
+  "time": "2027-01-01T16:50:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:d926ae8c-cf62-3146-b6f0-0a827c7e235f",
+  "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+  "time": "2027-01-01T17:05:45Z",
+  "tags": [
+   "analyst",
+   "legal"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:1391c5d9-7354-3bdd-a463-52eb131455f0",
+  "title": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+  "time": "2027-01-01T17:07:15Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:e0623844-1f2c-3981-86ae-6b69d9c5d2cc",
+  "title": "3 Rare Earth Stocks as US Supply Chains Shift Away From China",
+  "time": "2027-01-01T17:08:58Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:f5ce4b27-62ce-3533-81f0-fc9e19f3af5e",
+  "title": "3 Quantum Computing Stocks That Could Help Make You a Fortune",
+  "time": "2027-01-01T17:20:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:77b2e970-b5b3-3a55-8d3f-e1530eccf505",
+  "title": "Trump’s Best Big Stock Buy of 2026 Nearly Tripled",
+  "time": "2027-01-01T17:43:49Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:1755eb57-54bd-3008-a440-7f798356e204",
+  "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
+  "time": "2027-01-01T17:45:43Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:b105172e-c240-3ef1-84a8-0814f9d7fdfd",
+  "title": "How Much Risk is AI Market Concentration Posing?",
+  "time": "2027-01-01T18:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:aef0d6fa-9138-3fe8-b6ed-6ed186ed9d5d",
+  "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
+  "time": "2027-01-01T18:05:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:d2953b77-bba4-35e0-87b8-3dc7fe2aa6bb",
+  "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+  "time": "2027-01-01T18:36:24Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:06054877-29cb-30cc-aeff-ad25c077f803",
+  "title": "The Best Growth Stocks to Buy in 2027 With $1,000",
+  "time": "2027-01-01T18:50:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:1b7215e5-375b-328a-a3d9-9698e204da1c",
+  "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+  "time": "2027-01-01T19:00:08Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:f759cf04-82ad-3e1b-81a1-c07b19f8f543",
+  "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
+  "time": "2027-01-01T19:05:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:47303585-db7a-3be6-b62d-32dce65a0b46",
+  "title": "How to Invest in Rare Earths in 2027: 3 Stocks to Know",
+  "time": "2027-01-01T19:05:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:c9610477-77c8-3dde-99b3-d885a5800571",
+  "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+  "time": "2027-01-01T19:15:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "NVDA",
+  "id": "rss:69169607-3dbe-31f1-a1dd-1841b45e8b3d",
+  "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
+  "time": "2027-01-01T19:50:02Z",
+  "tags": []
+ },
+ {
   "ticker": "QNT",
   "id": "rss:7c1938e1-8c25-38d7-a610-c15b7d4b6e58",
   "title": "Quantum Stocks Bounce Back After Selloff: 2 Top Picks for 2027",
   "time": "2026-12-31T19:00:00Z",
+  "tags": []
+ },
+ {
+  "ticker": "QNT",
+  "id": "rss:69169607-3dbe-31f1-a1dd-1841b45e8b3d",
+  "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
+  "time": "2027-01-01T19:50:02Z",
   "tags": []
  },
  {
@@ -1231,6 +1698,54 @@
   "tags": []
  },
  {
+  "ticker": "SPY",
+  "id": "rss:20b25e0d-ed0e-33b0-86cf-2bdd06ea1d22",
+  "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+  "time": "2027-01-01T14:37:14Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:b0a6d3b2-3d27-37da-87a7-9ac35baf0ada",
+  "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+  "time": "2027-01-01T15:12:44Z",
+  "tags": [
+   "earnings",
+   "people",
+   "macro"
+  ]
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:fd33ec11-1a01-3cb1-810a-20ff88328470",
+  "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+  "time": "2027-01-01T15:50:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:41f3c8fe-be12-32fc-b10e-2e642be8c49a",
+  "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+  "time": "2027-01-01T17:01:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:e9f6f43a-182b-324c-88b3-a9c48ee18497",
+  "title": "Five Brothers’ College Fund Was 20,000 Beanie Babies. Their Dad Spent About $100,000 on Them. Years After the Crash, They Were Still in the Garage",
+  "time": "2027-01-01T17:53:09Z",
+  "tags": []
+ },
+ {
+  "ticker": "SPY",
+  "id": "rss:308ae5a8-52f0-3761-be02-1d2c9149d7f5",
+  "title": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
+  "time": "2027-01-01T18:02:45Z",
+  "tags": []
+ },
+ {
   "ticker": "TSLA",
   "id": "rss:8a114b18-eee9-3e83-9ff1-fa66bb3798c4",
   "title": "Musk Calls Cybercab “a Gamechanger.” Gary Marcus’s No Highways and 50 MPH Cap Say It’s Still Early",
@@ -1375,5 +1890,95 @@
   "tags": [
    "capital"
   ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:dc01d057-79d5-3014-b46f-18cc4fac78fb",
+  "title": "Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia",
+  "time": "2027-01-01T15:20:35Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:2a685a70-394a-3a82-ae61-6aafe0586740",
+  "title": "Tesla's European Comeback Could Get Another Boost",
+  "time": "2027-01-01T16:05:01Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:25ff01f0-3120-3225-aad8-e35b30fa06fb",
+  "title": "Lucid Tumbled 73% in 2026 Ahead of Its Fourth-Quarter Delivery Report. What Will It Take to Get LCID Stock Back to $3.50?",
+  "time": "2027-01-01T16:05:44Z",
+  "tags": [
+   "earnings"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:e193fd8d-8c56-3776-9695-06a1e2f1ce29",
+  "title": "Lucid Lost 75% in 2026. Its Q4 Delivery Report Is 2027’s First Test",
+  "time": "2027-01-01T16:08:12Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:d952e6a2-b8ac-3639-a96a-ff99d8b14973",
+  "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
+  "time": "2027-01-01T16:20:03Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:5dee2cdd-6e23-38e9-bf80-845ea56d0853",
+  "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
+  "time": "2027-01-01T16:35:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:70890b84-3747-3d36-8c42-ad4fb1ce2185",
+  "title": "Rivian Lost 35% in 2026. Now Its Q4 Deliveries Have to Beat a Record by 31%",
+  "time": "2027-01-01T16:42:49Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:7743108c-15d4-331d-9a01-28976f3d2789",
+  "title": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy?",
+  "time": "2027-01-01T17:50:02Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:a870ae18-646f-34f1-bc35-2336a8d154e5",
+  "title": "Robots Will Have “10 Times the Memory” of Today’s Self-Driving Cars, Says Micron’s CEO. That’s Micron’s Next Wave",
+  "time": "2027-01-01T17:56:32Z",
+  "tags": [
+   "people"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:32d688b2-1886-3fa9-8578-e71963addc32",
+  "title": "Tesla faces a looming test that could redefine its future",
+  "time": "2027-01-01T19:03:00Z",
+  "tags": [
+   "legal"
+  ]
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:5e411ff4-4e2c-3f33-aaae-859906292079",
+  "title": "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?",
+  "time": "2027-01-01T19:08:51Z",
+  "tags": []
+ },
+ {
+  "ticker": "TSLA",
+  "id": "rss:c9610477-77c8-3dde-99b3-d885a5800571",
+  "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+  "time": "2027-01-01T19:15:01Z",
+  "tags": []
  }
 ]
